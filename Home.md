@@ -6,5 +6,3 @@ Integrantes:
 
 SOLER, Ignacio
 SOLER, Lucía
-
-Sitio We Fix: https://ispc_fullstack_project.vercel.app/home
