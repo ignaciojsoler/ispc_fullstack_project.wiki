@@ -4,5 +4,5 @@ ISPC 2023 - Módulo Programador Web
 
 Integrantes:
 
-SOLER, Ignacio
-SOLER, Lucía
+- SOLER, Ignacio
+- SOLER, Lucía
